@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#1a1a2e"/>
+  <rect x="10" y="10" width="180" height="180" rx="18" fill="url(#grad)"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3366cc;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a4a9e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial Black, sans-serif" font-weight="900"
+        font-size="90" fill="white" opacity="0.95">R</text>
+  <text x="50%" y="78%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial, sans-serif" font-weight="700"
+        font-size="28" fill="rgba(255,255,255,0.75)" letter-spacing="6">TW</text>
+</svg>

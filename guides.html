@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roblox Guides — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link active">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html">🏠 Main Page</a></li>
+          <li><a href="guides.html" class="active">📚 Roblox Guides</a></li>
+          <li><a href="studio.html">🎮 Roblox Studio</a></li>
+          <li><a href="ai-tools.html">🤖 AI &amp; Tech Tools</a></li>
+          <li><a href="article.html">📄 Scripting Basics</a></li>
+          <li><a href="about.html">ℹ️ About</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Filter by Level</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="#">🟢 Beginner</a></li>
+          <li><a href="#">🔴 Advanced</a></li>
+          <li><a href="#">🔵 Studio</a></li>
+          <li><a href="#">🟡 Scripting</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Popular Guides</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="article.html">Scripting Basics</a></li>
+          <li><a href="studio.html">Studio Overview</a></li>
+          <li><a href="ai-tools.html">AI Tools Guide</a></li>
+          <li><a href="#">DataStore Tutorial</a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+    <div class="content-card">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <span>Roblox Guides</span>
+      </nav>
+
+      <!-- Page tabs -->
+      <div class="page-tabs">
+        <div class="page-tabs-left">
+          <a href="#" class="ptab active">📚 Guides Hub</a>
+          <a href="#" class="ptab">💬 Discussion</a>
+        </div>
+        <div class="page-tabs-right">
+          <a href="#" class="ptab">✏️ Suggest Guide</a>
+          <a href="#" class="ptab">🔄 Refresh</a>
+        </div>
+      </div>
+
+      <h1 class="article-title">Roblox Guides Hub</h1>
+      <p class="article-sub">Tutorials and walkthroughs for all skill levels — from your first script to advanced architecture.</p>
+
+      <!-- Filter bar -->
+      <div class="filter-bar">
+        <span class="filter-label">Filter:</span>
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="beginner">🟢 Beginner</button>
+        <button class="filter-btn" data-filter="advanced">🔴 Advanced</button>
+        <button class="filter-btn" data-filter="studio">🔵 Studio</button>
+        <button class="filter-btn" data-filter="scripting">🟡 Scripting</button>
+      </div>
+
+      <!-- Guide cards -->
+      <div class="guides-grid">
+
+        <a href="article.html" class="guide-card" data-category="beginner">
+          <span class="guide-level beginner">Beginner</span>
+          <div class="guide-title">Getting Started with Roblox Development</div>
+          <div class="guide-desc">Set up Roblox Studio, understand the interface, and build your very first place from scratch.</div>
+          <div class="guide-meta"><span>⏱️ 15 min</span><span>📅 Apr 10, 2025</span></div>
+        </a>
+
+        <a href="article.html" class="guide-card" data-category="beginner">
+          <span class="guide-level beginner">Beginner</span>
+          <div class="guide-title">Scripting Basics: Variables &amp; Functions</div>
+          <div class="guide-desc">Learn Lua fundamentals — variables, data types, functions, and conditionals — with hands-on examples.</div>
+          <div class="guide-meta"><span>⏱️ 10 min</span><span>📅 Apr 20, 2025</span></div>
+        </a>
+
+        <a href="article.html" class="guide-card" data-category="beginner">
+          <span class="guide-level beginner">Beginner</span>
+          <div class="guide-title">Your First Obby: Obstacle Course Basics</div>
+          <div class="guide-desc">Build a classic Roblox obstacle course with kill bricks, checkpoints, and a finish line using simple scripts.</div>
+          <div class="guide-meta"><span>⏱️ 20 min</span><span>📅 Apr 12, 2025</span></div>
+        </a>
+
+        <a href="studio.html" class="guide-card" data-category="studio">
+          <span class="guide-level studio">Studio</span>
+          <div class="guide-title">Mastering the Roblox Studio Interface</div>
+          <div class="guide-desc">Explore every panel in Roblox Studio — Explorer, Properties, Toolbox, Script Editor, and Output.</div>
+          <div class="guide-meta"><span>⏱️ 12 min</span><span>📅 Apr 28, 2025</span></div>
+        </a>
+
+        <a href="studio.html" class="guide-card" data-category="studio">
+          <span class="guide-level studio">Studio</span>
+          <div class="guide-title">Terrain &amp; Environment Design</div>
+          <div class="guide-desc">Use Studio's terrain editor to create realistic landscapes — mountains, oceans, forests, and caves.</div>
+          <div class="guide-meta"><span>⏱️ 18 min</span><span>📅 Apr 22, 2025</span></div>
+        </a>
+
+        <a href="studio.html" class="guide-card" data-category="studio">
+          <span class="guide-level studio">Studio</span>
+          <div class="guide-title">Importing &amp; Using 3D Models</div>
+          <div class="guide-desc">Learn to import custom 3D models into Roblox Studio via the Toolbox and the Mesh importer.</div>
+          <div class="guide-meta"><span>⏱️ 10 min</span><span>📅 Apr 15, 2025</span></div>
+        </a>
+
+        <a href="article.html" class="guide-card" data-category="scripting">
+          <span class="guide-level scripting">Scripting</span>
+          <div class="guide-title">Events &amp; the Roblox Signal System</div>
+          <div class="guide-desc">Understand RBXScriptSignals, Connect, Disconnect, and how to use built-in events effectively.</div>
+          <div class="guide-meta"><span>⏱️ 14 min</span><span>📅 Apr 20, 2025</span></div>
+        </a>
+
+        <a href="article.html" class="guide-card" data-category="scripting">
+          <span class="guide-level scripting">Scripting</span>
+          <div class="guide-title">Client-Server Architecture with RemoteEvents</div>
+          <div class="guide-desc">Master the client-server model — when to use Scripts vs. LocalScripts, and secure RemoteEvent patterns.</div>
+          <div class="guide-meta"><span>⏱️ 16 min</span><span>📅 Apr 21, 2025</span></div>
+        </a>
+
+        <a href="#" class="guide-card" data-category="scripting">
+          <span class="guide-level scripting">Scripting</span>
+          <div class="guide-title">DataStore: Saving Player Data</div>
+          <div class="guide-desc">Persist player progress, coins, and settings across sessions using Roblox's DataStore API.</div>
+          <div class="guide-meta"><span>⏱️ 20 min</span><span>📅 Apr 18, 2025</span></div>
+        </a>
+
+        <a href="#" class="guide-card" data-category="advanced">
+          <span class="guide-level advanced">Advanced</span>
+          <div class="guide-title">Advanced Lua: Metatables &amp; OOP</div>
+          <div class="guide-desc">Leverage metatables to build object-oriented systems, custom classes, and inheritance in Lua.</div>
+          <div class="guide-meta"><span>⏱️ 25 min</span><span>📅 Apr 18, 2025</span></div>
+        </a>
+
+        <a href="#" class="guide-card" data-category="advanced">
+          <span class="guide-level advanced">Advanced</span>
+          <div class="guide-title">Coroutines &amp; Task Scheduling</div>
+          <div class="guide-desc">Use <code>task.spawn</code>, <code>task.wait</code>, and coroutines to manage async code without lag spikes.</div>
+          <div class="guide-meta"><span>⏱️ 18 min</span><span>📅 Apr 17, 2025</span></div>
+        </a>
+
+        <a href="ai-tools.html" class="guide-card" data-category="advanced">
+          <span class="guide-level advanced">Advanced</span>
+          <div class="guide-title">Using AI Tools to Accelerate Development</div>
+          <div class="guide-desc">Integrate Lemonade AI and other tools into your workflow to generate scripts, debug faster, and ship quicker.</div>
+          <div class="guide-meta"><span>⏱️ 12 min</span><span>📅 Apr 30, 2025</span></div>
+        </a>
+
+      </div><!-- /guides-grid -->
+
+    </div><!-- /content-card -->
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="ft-title">RobloxTechWiki</div>
+        <ul class="ft-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#contribute">How to Contribute</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Navigate</div>
+        <ul class="ft-links">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="studio.html">Roblox Studio</a></li>
+          <li><a href="ai-tools.html">AI Tools</a></li>
+          <li><a href="article.html">Scripting</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Legal</div>
+        <ul class="ft-links">
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Recent Changes</div>
+        <ul class="ft-links">
+          <li><a href="#">4 new guides added</a></li>
+          <li><a href="ai-tools.html">Updated: AI Tools</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

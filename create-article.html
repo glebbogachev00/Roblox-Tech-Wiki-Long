@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Article — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html">🏠 Main Page</a></li>
+          <li><a href="guides.html">📚 Guides</a></li>
+          <li><a href="studio.html">🎮 Studio</a></li>
+          <li><a href="ai-tools.html">🤖 AI Tools</a></li>
+          <li><a href="about.html">ℹ️ About</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Markdown Quick Ref</div>
+      <div class="sb-panel-body" style="font-family:var(--font-ui);font-size:12px;color:var(--text2);line-height:1.8">
+        <div><code style="color:#f97583;font-size:11px">## Heading 2</code></div>
+        <div><code style="color:#f97583;font-size:11px">### Heading 3</code></div>
+        <div><code style="color:#f97583;font-size:11px">**bold text**</code></div>
+        <div><code style="color:#f97583;font-size:11px">_italic text_</code></div>
+        <div><code style="color:#f97583;font-size:11px">- list item</code></div>
+        <div><code style="color:#f97583;font-size:11px">`inline code`</code></div>
+        <div><code style="color:#f97583;font-size:11px">[text](url)</code></div>
+        <div style="margin-top:.5rem;padding-top:.5rem;border-top:1px solid var(--border-l)">Leave a blank line between paragraphs.</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+    <div class="content-card">
+
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <a href="guides.html">Guides</a>
+        <span class="bc-sep">›</span>
+        <span id="editor-page-label">Create Article</span>
+      </nav>
+
+      <h1 class="article-title">✏️ <span id="editor-page-title">Create New Article</span></h1>
+      <p class="article-sub">Share your knowledge with the community. Articles are saved in your browser and visible to everyone on this device.</p>
+
+      <!-- ── Auth status banner (filled by JS) ── -->
+      <div id="auth-status-banner"></div>
+
+      <!-- ── Error / Success alerts ── -->
+      <div class="alert alert-error"   id="editor-error"  role="alert"></div>
+      <div class="alert alert-success" id="editor-success" role="status"></div>
+
+      <!-- ── The article form ── -->
+      <form id="article-form" novalidate autocomplete="off">
+
+        <!-- Title -->
+        <div class="form-group">
+          <label class="form-label" for="a-title">
+            Article Title <span style="color:#f87171">*</span>
+          </label>
+          <input
+            class="form-input" type="text" id="a-title"
+            placeholder="e.g. Guide to the Nuclear Power Plant in Industrialist"
+            maxlength="120" />
+        </div>
+
+        <!-- Category + Tags -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.85rem">
+          <div class="form-group">
+            <label class="form-label" for="a-category">
+              Category <span style="color:#f87171">*</span>
+            </label>
+            <select class="form-select" id="a-category">
+              <option value="">— Select a category —</option>
+              <option value="Game Guide">🎮 Game Guide</option>
+              <option value="Beginner">🟢 Beginner</option>
+              <option value="Advanced">🔴 Advanced</option>
+              <option value="Studio">🔵 Studio</option>
+              <option value="Scripting">🟡 Scripting</option>
+              <option value="AI Tools">🟣 AI Tools</option>
+              <option value="Tips & Tricks">💡 Tips &amp; Tricks</option>
+              <option value="Other">📁 Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="a-tags">Tags</label>
+            <input
+              class="form-input" type="text" id="a-tags"
+              placeholder="Industrialist, Nuclear, Guide" />
+            <div class="form-hint">Comma-separated. Optional.</div>
+          </div>
+        </div>
+
+        <!-- Short description -->
+        <div class="form-group">
+          <label class="form-label" for="a-excerpt">
+            Short Description <span style="color:#f87171">*</span>
+          </label>
+          <textarea
+            class="form-textarea" id="a-excerpt" rows="2"
+            placeholder="A one-sentence summary shown in search results and guide cards."></textarea>
+        </div>
+
+        <!-- Content editor -->
+        <div class="form-group">
+          <label class="form-label">
+            Article Content <span style="color:#f87171">*</span>
+          </label>
+
+          <!-- Write / Preview tabs -->
+          <div class="editor-tabs">
+            <button type="button" class="editor-tab active" id="tab-edit">✏️ Write</button>
+            <button type="button" class="editor-tab"        id="tab-preview">👁️ Preview</button>
+          </div>
+
+          <!-- Formatting toolbar -->
+          <div class="editor-toolbar">
+            <button type="button" class="editor-btn" data-insert="## "  title="Heading 2">H2</button>
+            <button type="button" class="editor-btn" data-insert="### " title="Heading 3">H3</button>
+            <button type="button" class="editor-btn" data-wrap="**"     title="Bold"><strong>B</strong></button>
+            <button type="button" class="editor-btn" data-wrap="_"      title="Italic"><em>I</em></button>
+            <button type="button" class="editor-btn" data-wrap="`"      title="Code">Code</button>
+            <button type="button" class="editor-btn" data-insert="- "   title="Bullet list">• List</button>
+            <button type="button" class="editor-btn" data-insert="[link text](https://)" title="Hyperlink">🔗 Link</button>
+            <button type="button" class="editor-btn" data-insert="---&#10;" title="Horizontal rule">———</button>
+            <button type="button" class="editor-btn" id="img-upload-btn" title="Insert Image">🖼️ Image</button>
+            <input type="file" id="img-file-input" accept="image/*" style="display:none" />
+          </div>
+
+          <!-- Write area -->
+          <div id="editor-write-wrap">
+            <textarea
+              class="editor-area" id="a-content"
+              placeholder="Write your article here…
+
+## Overview
+Start with a brief introduction.
+
+## Section 1
+Your first main section goes here.
+
+### Sub-section
+Details go here.
+
+- Bullet point one
+- Bullet point two
+
+## Conclusion
+Wrap up with key takeaways."></textarea>
+          </div>
+
+          <!-- Preview area -->
+          <div class="editor-preview" id="a-preview"></div>
+
+          <!-- Footer row -->
+          <div class="editor-meta">
+            <span>Markdown supported · blank line = new paragraph</span>
+            <span id="char-count">0 chars</span>
+          </div>
+        </div>
+
+        <!-- Submit row -->
+        <div class="editor-actions">
+          <button type="submit" class="btn-primary" id="editor-submit" style="max-width:220px">
+            🚀 Publish Article
+          </button>
+          <a href="guides.html" class="btn-secondary">Cancel</a>
+          <span id="saving-indicator" style="font-family:var(--font-ui);font-size:13px;color:var(--text2);display:none">Saving…</span>
+        </div>
+
+      </form>
+
+    </div><!-- /content-card -->
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

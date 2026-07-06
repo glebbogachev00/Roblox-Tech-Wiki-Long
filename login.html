@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== AUTH PAGE ===== -->
+<div class="auth-page">
+  <div class="auth-card">
+
+    <div class="auth-card-header">
+      <div class="auth-icon">🔑</div>
+      <div class="auth-title">Welcome back</div>
+      <div class="auth-sub">Log in to your RobloxTechWiki account</div>
+    </div>
+
+    <div class="auth-body">
+      <div class="demo-notice">
+        ⚠️ <strong>Demo mode:</strong> Accounts are stored locally in your browser. Use any username and password — nothing is sent to a server.
+      </div>
+
+      <div class="alert alert-error" id="login-error"></div>
+
+      <form id="login-form" autocomplete="off" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="l-username">Username</label>
+          <input class="form-input" type="text" id="l-username" placeholder="Your username" required autocomplete="username" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="l-password">Password</label>
+          <input class="form-input" type="password" id="l-password" placeholder="Your password" required autocomplete="current-password" />
+        </div>
+
+        <button type="submit" class="btn-primary" style="margin-top:.25rem">
+          🔑 Log In
+        </button>
+      </form>
+    </div>
+
+    <div class="auth-footer">
+      Don't have an account? <a href="register.html">Create one →</a>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

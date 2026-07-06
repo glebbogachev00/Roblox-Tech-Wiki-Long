@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link active">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-panel">
+      <div class="sb-panel-title">Contents</div>
+      <div class="sb-panel-body">
+        <ul class="sb-toc-list">
+          <li><a href="#what-is">What is RobloxTechWiki?</a></li>
+          <li><a href="#mission">Our Mission</a></li>
+          <li><a href="#contribute">How to Contribute</a></li>
+          <li><a href="#guidelines">Content Guidelines</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html">🏠 Main Page</a></li>
+          <li><a href="guides.html">📚 Roblox Guides</a></li>
+          <li><a href="studio.html">🎮 Roblox Studio</a></li>
+          <li><a href="ai-tools.html">🤖 AI &amp; Tech Tools</a></li>
+          <li><a href="article.html">📄 Scripting Basics</a></li>
+          <li><a href="about.html" class="active">ℹ️ About</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Wiki Stats</div>
+      <div class="sb-panel-body" style="font-family:var(--font-ui);font-size:13px;color:var(--text2)">
+        <div style="padding:4px 0;border-bottom:1px solid var(--border-l)">📄 Articles: <strong style="color:var(--text)">120</strong></div>
+        <div style="padding:4px 0;border-bottom:1px solid var(--border-l)">📁 Categories: <strong style="color:var(--text)">5</strong></div>
+        <div style="padding:4px 0;border-bottom:1px solid var(--border-l)">✏️ Edits: <strong style="color:var(--text)">847</strong></div>
+        <div style="padding:4px 0">👥 Contributors: <strong style="color:var(--text)">12</strong></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+    <div class="content-card">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <span>About</span>
+      </nav>
+
+      <!-- Page tabs -->
+      <div class="page-tabs">
+        <div class="page-tabs-left">
+          <a href="#" class="ptab active">ℹ️ About</a>
+          <a href="#" class="ptab">💬 Discussion</a>
+        </div>
+        <div class="page-tabs-right">
+          <a href="#" class="ptab">✏️ Edit</a>
+          <a href="#" class="ptab">🕐 History</a>
+        </div>
+      </div>
+
+      <h1 class="article-title">About RobloxTechWiki</h1>
+      <p class="article-sub">The free, community-driven knowledge base for Roblox developers.</p>
+
+      <div class="content-body">
+
+        <h2 id="what-is">What is RobloxTechWiki?</h2>
+        <p>
+          <strong>RobloxTechWiki</strong> is a free, open-access knowledge base and tutorial hub
+          dedicated to <a href="studio.html" class="wiki-link">Roblox Studio</a>, Lua scripting,
+          and the rapidly expanding ecosystem of <a href="ai-tools.html" class="wiki-link">AI tools</a>
+          built for Roblox game development.
+        </p>
+        <p>
+          Inspired by community wikis like Fischipedia and Miraheze-hosted wikis, RobloxTechWiki
+          aims to be the most comprehensive, up-to-date, and beginner-friendly resource for
+          anyone looking to create on the Roblox platform — from curious kids writing their first
+          script to experienced developers building complex multiplayer experiences.
+        </p>
+        <p>
+          Unlike other documentation sources, this wiki is community-maintained, meaning anyone
+          with knowledge to share can contribute. Articles are written by developers, for developers.
+        </p>
+
+        <h2 id="mission">Our Mission</h2>
+        <p>RobloxTechWiki exists to:</p>
+        <ul>
+          <li>📚 Provide <strong>free, high-quality</strong> tutorials and guides for all skill levels</li>
+          <li>🤖 Document the growing landscape of <strong>AI tools</strong> for Roblox developers</li>
+          <li>🌍 Be accessible to <strong>developers worldwide</strong>, regardless of experience or background</li>
+          <li>🔄 Stay <strong>up-to-date</strong> with Roblox platform changes and new tools</li>
+          <li>🤝 Foster a <strong>collaborative community</strong> of knowledge-sharers</li>
+        </ul>
+        <p>
+          We believe that learning to build on Roblox should be open, free, and fun. Great
+          documentation is the foundation of a great community.
+        </p>
+
+        <h2 id="contribute">How to Contribute</h2>
+        <p>
+          RobloxTechWiki is a community project and welcomes contributions from anyone who wants
+          to help. Here's how you can get involved:
+        </p>
+
+        <h3>Write or Improve Articles</h3>
+        <p>
+          Click the <strong>Edit / Contribute</strong> button on any article page to suggest
+          changes or additions. Whether it's fixing a typo, clarifying an explanation, or adding
+          a whole new section — all contributions are valued.
+        </p>
+
+        <h3>Report Issues</h3>
+        <p>
+          Found outdated information, a broken link, or a factual error? Use the
+          <strong>Discussion</strong> tab on any article to flag it, or contact us directly (see
+          <a href="#contact" class="wiki-link">Contact</a> below).
+        </p>
+
+        <h3>Add New Articles</h3>
+        <p>
+          Know a topic that isn't covered here? We welcome new articles on any Roblox
+          development topic — Studio features, scripting patterns, game design, AI tools,
+          community resources, and more.
+        </p>
+
+        <h3>What Makes a Good Article</h3>
+        <table class="wiki-table">
+          <thead><tr><th>Do ✔</th><th>Don't ✗</th></tr></thead>
+          <tbody>
+            <tr><td>Use clear, plain language</td><td>Use jargon without explanation</td></tr>
+            <tr><td>Include working code examples</td><td>Post untested code</td></tr>
+            <tr><td>Cite official Roblox documentation</td><td>Share unverified claims</td></tr>
+            <tr><td>Keep articles up-to-date</td><td>Leave outdated information without a note</td></tr>
+            <tr><td>Add relevant categories and tags</td><td>Create duplicate articles</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="guidelines">Content Guidelines</h2>
+        <p>
+          All content on RobloxTechWiki must adhere to the following guidelines:
+        </p>
+        <ul>
+          <li>Content must be relevant to Roblox development or related technologies</li>
+          <li>Articles must be factually accurate and not misleading</li>
+          <li>Do not copy-paste content from Roblox's official documentation verbatim — summarize and explain instead</li>
+          <li>Be respectful and constructive in discussion and edit notes</li>
+          <li>Do not include advertising, spam, or promotional content</li>
+          <li>Content is published under <strong>CC BY-SA 4.0</strong> — by contributing you agree to this license</li>
+        </ul>
+
+        <div class="notice">
+          <strong>📜 License</strong>
+          All original content on RobloxTechWiki is licensed under
+          <strong>Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</strong>,
+          unless otherwise noted. You are free to share and adapt content with attribution.
+        </div>
+
+        <h2 id="contact">Contact</h2>
+        <p>
+          Have a question, want to report a serious issue, or interested in partnering with
+          RobloxTechWiki? Reach out via:
+        </p>
+        <ul>
+          <li>📧 <strong>Email:</strong> contact@robloxtechwiki.example</li>
+          <li>💬 <strong>Discussion tabs</strong> on any article page</li>
+          <li>🐛 <strong>Bug reports:</strong> Use the Discussion tab on the affected article</li>
+        </ul>
+
+        <div class="notice tip">
+          <strong>⚠️ Disclaimer</strong>
+          RobloxTechWiki is an independent community project and is not affiliated with,
+          endorsed by, or connected to Roblox Corporation in any way. "Roblox" is a trademark
+          of Roblox Corporation.
+        </div>
+
+      </div><!-- /content-body -->
+
+      <div class="article-cats">
+        <span class="cats-label">Categories:</span>
+        <a href="#" class="cat-tag">Wiki</a>
+        <a href="#" class="cat-tag">Meta</a>
+        <a href="#" class="cat-tag">Community</a>
+      </div>
+
+      <div class="article-foot">
+        <span class="article-ts">📅 Last edited <strong>January 1, 2025</strong></span>
+        <a href="#" class="btn-edit">✏️ Edit / Contribute</a>
+      </div>
+
+    </div><!-- /content-card -->
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="ft-title">RobloxTechWiki</div>
+        <ul class="ft-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#contribute">How to Contribute</a></li>
+          <li><a href="#mission">Our Mission</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Navigate</div>
+        <ul class="ft-links">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="studio.html">Roblox Studio</a></li>
+          <li><a href="ai-tools.html">AI Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Legal</div>
+        <ul class="ft-links">
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">CC BY-SA 4.0</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Recent Changes</div>
+        <ul class="ft-links">
+          <li><a href="ai-tools.html">Updated: AI Tools</a></li>
+          <li><a href="studio.html">Updated: Studio</a></li>
+          <li><a href="guides.html">New: 4 Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

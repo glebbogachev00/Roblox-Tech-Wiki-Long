@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI &amp; Tech Tools — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link active">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-panel">
+      <div class="sb-panel-title">Contents <button class="toc-toggle-btn" id="toc-toggle">[hide]</button></div>
+      <div class="sb-panel-body">
+        <ul class="sb-toc-list" id="toc-list">
+          <li><a href="#overview"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">1</span>Overview</a></li>
+          <li><a href="#lemonade"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">2</span>Lemonade AI</a></li>
+          <li><a href="#pishi"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">3</span>Pishi.ai</a></li>
+          <li><a href="#roblox-ai"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">4</span>Roblox AI Assistant</a></li>
+          <li><a href="#comparison"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">5</span>Comparison Table</a></li>
+          <li><a href="#future"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">6</span>Future Tools</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html">🏠 Main Page</a></li>
+          <li><a href="guides.html">📚 Roblox Guides</a></li>
+          <li><a href="studio.html">🎮 Roblox Studio</a></li>
+          <li><a href="ai-tools.html" class="active">🤖 AI &amp; Tech Tools</a></li>
+          <li><a href="article.html">📄 Scripting Basics</a></li>
+          <li><a href="about.html">ℹ️ About</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">AI Tools</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="#lemonade">🍋 Lemonade AI</a></li>
+          <li><a href="#pishi">🐟 Pishi.ai</a></li>
+          <li><a href="#roblox-ai">🤖 Roblox Assistant</a></li>
+          <li><a href="#comparison">📊 Comparison</a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+    <div class="content-card">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <span>AI &amp; Tech Tools</span>
+      </nav>
+
+      <!-- Page tabs -->
+      <div class="page-tabs">
+        <div class="page-tabs-left">
+          <a href="#" class="ptab active">🤖 Article</a>
+          <a href="#" class="ptab">💬 Discussion</a>
+        </div>
+        <div class="page-tabs-right">
+          <a href="#" class="ptab">✏️ Edit</a>
+          <a href="#" class="ptab">🕐 History</a>
+          <a href="#" class="ptab">🔄 Refresh</a>
+        </div>
+      </div>
+
+      <!-- Infobox -->
+      <div class="infobox">
+        <div class="infobox-head">AI Tools for Roblox</div>
+        <div class="infobox-img">🤖</div>
+        <table>
+          <tr><th>Tools Covered</th><td>3</td></tr>
+          <tr><th>Primary Use</th><td>Script generation, asset creation</td></tr>
+          <tr><th>Platforms</th><td>Web, Studio plugin</td></tr>
+          <tr><th>Cost</th><td>Free / Freemium</td></tr>
+          <tr><th>Category</th><td><a href="guides.html">AI Tools</a></td></tr>
+          <tr><th>Last Updated</th><td>Apr 30, 2025</td></tr>
+        </table>
+        <div class="infobox-caption">AI is rapidly changing how Roblox games are built.</div>
+      </div>
+
+      <h1 class="article-title">AI &amp; Tech Tools for Roblox</h1>
+      <p class="article-sub">A guide to the AI-powered tools reshaping Roblox development in 2025.</p>
+      <div class="article-meta">
+        <span>📁 Category: <a href="guides.html">AI Tools</a></span>
+        <span>🕐 Last edited: <strong>April 30, 2025</strong></span>
+        <span>👁️ 3,847 views</span>
+      </div>
+
+      <div class="content-body clearfix">
+
+        <h2 id="overview">Overview</h2>
+        <p>
+          Artificial intelligence has become an increasingly important part of the Roblox
+          development ecosystem. AI tools help developers — from beginners to professionals —
+          write scripts faster, generate 3D assets, debug code, and design game systems with
+          far less effort than before.
+        </p>
+        <p>
+          In this article, we cover the three most notable AI tools available to Roblox developers
+          today: <a href="#lemonade" class="wiki-link">Lemonade AI</a>,
+          <a href="#pishi" class="wiki-link">Pishi.ai</a>, and the
+          <a href="#roblox-ai" class="wiki-link">Roblox AI Assistant</a> built into
+          <a href="studio.html" class="wiki-link">Roblox Studio</a>.
+        </p>
+
+        <!-- Lemonade AI -->
+        <h2 id="lemonade">🍋 Lemonade AI</h2>
+        <p>
+          <strong>Lemonade AI</strong> is a generative AI platform built specifically for
+          Roblox developers. It allows users to describe game mechanics, assets, or scripts in
+          plain English and receive working Lua code or 3D models in seconds.
+        </p>
+        <h3>Key Features</h3>
+        <ul>
+          <li><strong>Script Generator</strong> — describe what you want in English, get Lua code</li>
+          <li><strong>Asset Creator</strong> — generate textures and simple 3D models from text prompts</li>
+          <li><strong>Studio Plugin</strong> — integrates directly into Roblox Studio's toolbar</li>
+          <li><strong>Explain Mode</strong> — paste any script and get a plain-English explanation</li>
+          <li><strong>Debug Assistant</strong> — describe your error and get suggested fixes</li>
+        </ul>
+        <h3>Example Usage</h3>
+        <pre><code>-- Prompt: "Make a script that gives the player 10 coins when they touch this part"
+-- Lemonade AI generates:
+
+local part = script.Parent
+local function onTouch(hit)
+    local player = game.Players:GetPlayerFromCharacter(hit.Parent)
+    if player then
+        local leaderstats = player:FindFirstChild("leaderstats")
+        if leaderstats then
+            leaderstats.Coins.Value = leaderstats.Coins.Value + 10
+        end
+    end
+end
+part.Touched:Connect(onTouch)</code></pre>
+        <div class="notice">
+          <strong>🌐 Website</strong>
+          Lemonade AI is available as a web app and Roblox Studio plugin.
+          Search "Lemonade AI Roblox" to find the official site.
+        </div>
+
+        <!-- Pishi.ai -->
+        <h2 id="pishi">🐟 Pishi.ai</h2>
+        <p>
+          <strong>Pishi.ai</strong> is an AI coding assistant originally designed for
+          <a href="https://scratch.mit.edu" class="wiki-link">Scratch</a> and block-based
+          programming. It has since expanded to support Lua-flavored scripting guidance, making
+          it particularly useful for educators teaching younger students Roblox development.
+        </p>
+        <h3>Key Features</h3>
+        <ul>
+          <li><strong>Block-to-Lua translator</strong> — converts Scratch-style block logic to Lua concepts</li>
+          <li><strong>Beginner-friendly explanations</strong> — designed for ages 8+ with simple language</li>
+          <li><strong>Interactive tutor</strong> — asks guiding questions instead of just giving answers</li>
+          <li><strong>Curriculum mode</strong> — structured lesson plans for teachers</li>
+          <li><strong>Multi-language support</strong> — available in 20+ languages</li>
+        </ul>
+
+        <!-- Roblox AI Assistant -->
+        <h2 id="roblox-ai">🤖 Roblox AI Assistant (Built-in)</h2>
+        <p>
+          Roblox Corporation has been building AI assistance directly into Studio. The
+          <strong>Roblox AI Assistant</strong> is accessible from within the Script Editor and
+          requires no additional installation.
+        </p>
+        <h3>Current Capabilities</h3>
+        <ul>
+          <li>Generate scripts from a chat-style prompt</li>
+          <li>Explain selected code in plain English</li>
+          <li>Autocomplete multi-line code blocks</li>
+          <li>Generate unit tests for your scripts</li>
+        </ul>
+        <div class="notice warn">
+          <strong>⚠️ Beta Status</strong>
+          As of 2025, the Roblox AI Assistant is still in beta and rolling out to creators
+          gradually. Some features may not be available in all regions.
+        </div>
+
+        <!-- Comparison Table -->
+        <h2 id="comparison">📊 Tool Comparison</h2>
+        <table class="wiki-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Lemonade AI</th>
+              <th>Pishi.ai</th>
+              <th>Roblox AI Assistant</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Script generation</td>
+              <td class="tick">✔ Full</td>
+              <td class="part">⚡ Guided</td>
+              <td class="tick">✔ Full</td>
+            </tr>
+            <tr>
+              <td>Asset creation</td>
+              <td class="tick">✔ Yes</td>
+              <td class="cross">✗ No</td>
+              <td class="part">⚡ Limited</td>
+            </tr>
+            <tr>
+              <td>Studio plugin</td>
+              <td class="tick">✔ Yes</td>
+              <td class="cross">✗ No</td>
+              <td class="tick">✔ Built-in</td>
+            </tr>
+            <tr>
+              <td>Beginner-friendly</td>
+              <td class="part">⚡ Moderate</td>
+              <td class="tick">✔ Very</td>
+              <td class="part">⚡ Moderate</td>
+            </tr>
+            <tr>
+              <td>Scratch / blocks support</td>
+              <td class="cross">✗ No</td>
+              <td class="tick">✔ Yes</td>
+              <td class="cross">✗ No</td>
+            </tr>
+            <tr>
+              <td>Free tier available</td>
+              <td class="tick">✔ Yes</td>
+              <td class="tick">✔ Yes</td>
+              <td class="tick">✔ Yes</td>
+            </tr>
+            <tr>
+              <td>Code explanation</td>
+              <td class="tick">✔ Yes</td>
+              <td class="tick">✔ Yes</td>
+              <td class="tick">✔ Yes</td>
+            </tr>
+            <tr>
+              <td>Requires account</td>
+              <td class="tick">Yes</td>
+              <td class="tick">Yes</td>
+              <td class="tick">Roblox account</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Future Tools -->
+        <h2 id="future">🔭 Future AI Tools</h2>
+        <p>
+          The AI tooling landscape for Roblox is evolving rapidly. Upcoming and emerging tools
+          to watch include:
+        </p>
+        <ul>
+          <li><strong>Roblox Generative AI (Project)</strong> — Roblox's own roadmap includes
+              full 3D world generation from text prompts, announced for future Studio releases.</li>
+          <li><strong>AI NPC Behaviors</strong> — Tools to give non-player characters dynamic,
+              context-aware dialogue and pathfinding, powered by LLMs.</li>
+          <li><strong>Procedural Level Generation</strong> — AI-driven layout generation so
+              your game world can be unique for every playthrough.</li>
+          <li><strong>Voice-driven scripting</strong> — Dictate your game logic out loud and have
+              AI translate it to Lua in real time.</li>
+        </ul>
+        <p>
+          As these tools mature, RobloxTechWiki will expand this article to cover each one in
+          detail. <a href="about.html#contribute" class="wiki-link">Contribute</a> if you know
+          of tools we have missed.
+        </p>
+
+      </div><!-- /content-body -->
+
+      <div class="article-cats">
+        <span class="cats-label">Categories:</span>
+        <a href="guides.html" class="cat-tag">AI Tools</a>
+        <a href="guides.html" class="cat-tag">Scripting</a>
+        <a href="studio.html" class="cat-tag">Roblox Studio</a>
+        <a href="guides.html" class="cat-tag">Development Tools</a>
+        <a href="guides.html" class="cat-tag">2025</a>
+      </div>
+
+      <div class="article-foot">
+        <span class="article-ts">📅 Last edited <strong>April 30, 2025</strong> by RobloxTechWiki editors</span>
+        <a href="#" class="btn-edit">✏️ Edit / Contribute</a>
+      </div>
+
+    </div><!-- /content-card -->
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="ft-title">RobloxTechWiki</div>
+        <ul class="ft-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#contribute">How to Contribute</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Navigate</div>
+        <ul class="ft-links">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="studio.html">Roblox Studio</a></li>
+          <li><a href="article.html">Scripting</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Legal</div>
+        <ul class="ft-links">
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Recent Changes</div>
+        <ul class="ft-links">
+          <li><a href="#">Comparison table added</a></li>
+          <li><a href="#">Pishi.ai section updated</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

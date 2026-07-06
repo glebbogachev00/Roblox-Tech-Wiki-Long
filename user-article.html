@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-panel">
+      <div class="sb-panel-title">Contents <button class="toc-toggle-btn" id="toc-toggle">[hide]</button></div>
+      <div class="sb-panel-body">
+        <ul class="sb-toc-list" id="toc-list">
+          <!-- populated by script.js buildTOC() -->
+        </ul>
+      </div>
+    </div>
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html">🏠 Main Page</a></li>
+          <li><a href="guides.html">📚 Roblox Guides</a></li>
+          <li><a href="studio.html">🎮 Roblox Studio</a></li>
+          <li><a href="ai-tools.html">🤖 AI &amp; Tech Tools</a></li>
+          <li><a href="about.html">ℹ️ About</a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+    <div class="content-card">
+
+      <!-- Breadcrumb (filled by JS) -->
+      <nav class="breadcrumb" id="ua-breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <a href="guides.html">Guides</a>
+      </nav>
+
+      <!-- Page action tabs -->
+      <div class="page-tabs">
+        <div class="page-tabs-left">
+          <a href="#" class="ptab active">📄 Article</a>
+          <a href="#" class="ptab">💬 Discussion</a>
+        </div>
+        <div class="page-tabs-right" id="ua-tabs-right">
+          <!-- Edit / Delete injected by JS if author -->
+        </div>
+      </div>
+
+      <!-- Article content injected by script.js -->
+      <div id="ua-content">
+        <div class="no-results" style="padding:3rem 0;text-align:center">
+          <p>Loading article…</p>
+        </div>
+      </div>
+
+    </div><!-- /content-card -->
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="ft-title">RobloxTechWiki</div>
+        <ul class="ft-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#contribute">How to Contribute</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Navigate</div>
+        <ul class="ft-links">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="studio.html">Roblox Studio</a></li>
+          <li><a href="ai-tools.html">AI Tools</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Legal</div>
+        <ul class="ft-links">
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

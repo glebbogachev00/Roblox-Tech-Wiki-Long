@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RobloxTechWiki — Main Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-logo-wrap">
+      <div class="sb-logo-icon">RTW</div>
+      <div class="sb-logo-name">RobloxTechWiki</div>
+      <div class="sb-logo-sub">The Roblox Knowledge Base</div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html"   class="active">🏠 Main Page</a></li>
+          <li><a href="guides.html">📚 Roblox Guides</a></li>
+          <li><a href="studio.html">🎮 Roblox Studio</a></li>
+          <li><a href="ai-tools.html">🤖 AI &amp; Tech Tools</a></li>
+          <li><a href="article.html">📄 Scripting Basics</a></li>
+          <li><a href="about.html">ℹ️ About</a></li>
+          <li><a href="search.html">🔎 Search</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Categories</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="guides.html">🟢 Beginner</a></li>
+          <li><a href="guides.html">🔴 Advanced</a></li>
+          <li><a href="studio.html">🔵 Studio</a></li>
+          <li><a href="article.html">🟡 Scripting</a></li>
+          <li><a href="ai-tools.html">🟣 AI Tools</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Community</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="#">Recent Changes</a></li>
+          <li><a href="#">New Articles</a></li>
+          <li><a href="about.html#contribute">How to Contribute</a></li>
+          <li><a href="#">Help Desk</a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+
+    <!-- Hero Card -->
+    <div class="content-card" style="padding:0;overflow:hidden;">
+      <div class="hero">
+        <div class="hero-inner">
+          <div class="hero-icon-wrap">RTW</div>
+          <h1 class="hero-title">Welcome to RobloxTechWiki</h1>
+          <p class="hero-sub">The free, community-driven knowledge base for Roblox development,<br>Roblox Studio, scripting, and AI tools.</p>
+          <div class="hero-btns">
+            <a href="guides.html"   class="hbtn hbtn-blue">📚 Guides</a>
+            <a href="studio.html"   class="hbtn hbtn-green">🎮 Studio</a>
+            <a href="ai-tools.html" class="hbtn hbtn-purple">🤖 AI Tools</a>
+            <a href="article.html"  class="hbtn hbtn-orange">📝 Scripting</a>
+            <a href="about.html"    class="hbtn hbtn-gray">ℹ️ About</a>
+          </div>
+          <div class="hero-search">
+            <input type="text" id="hero-search-input" placeholder="Search articles…" autocomplete="off" />
+            <button id="hero-search-btn">Search</button>
+          </div>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-num">120</span>
+          <span class="stat-label">Articles</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Categories</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">3</span>
+          <span class="stat-label">AI Tools Covered</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">Daily</span>
+          <span class="stat-label">Updated</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Navigation (Fisch Wiki style) -->
+    <div class="content-card">
+      <h2 class="sec-head">📂 Browse by Category</h2>
+      <table class="cat-nav-table">
+        <tbody>
+          <tr>
+            <td class="cat-row-head">🎮 Studio</td>
+            <td class="cat-cells">
+              <div class="cat-cells-inner">
+                <a href="studio.html"               class="cat-cell-item"><span class="cat-cell-icon">🏗️</span> Overview</a>
+                <a href="studio.html#download"      class="cat-cell-item"><span class="cat-cell-icon">⬇️</span> Download</a>
+                <a href="studio.html#tools"         class="cat-cell-item"><span class="cat-cell-icon">🛠️</span> Tools</a>
+                <a href="studio.html#ai-tools"      class="cat-cell-item"><span class="cat-cell-icon">🤖</span> AI in Studio</a>
+                <a href="studio.html#terrain"       class="cat-cell-item"><span class="cat-cell-icon">🌍</span> Terrain Editor</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="cat-row-head">📝 Scripting</td>
+            <td class="cat-cells">
+              <div class="cat-cells-inner">
+                <a href="article.html"              class="cat-cell-item"><span class="cat-cell-icon">📄</span> Basics</a>
+                <a href="article.html#variables"    class="cat-cell-item"><span class="cat-cell-icon">📦</span> Variables</a>
+                <a href="article.html#functions"    class="cat-cell-item"><span class="cat-cell-icon">⚙️</span> Functions</a>
+                <a href="article.html#events"       class="cat-cell-item"><span class="cat-cell-icon">⚡</span> Events</a>
+                <a href="guides.html"               class="cat-cell-item"><span class="cat-cell-icon">🚀</span> Advanced Lua</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="cat-row-head">🤖 AI Tools</td>
+            <td class="cat-cells">
+              <div class="cat-cells-inner">
+                <a href="ai-tools.html"             class="cat-cell-item"><span class="cat-cell-icon">🍋</span> Lemonade AI</a>
+                <a href="ai-tools.html#pishi"       class="cat-cell-item"><span class="cat-cell-icon">🐟</span> Pishi.ai</a>
+                <a href="ai-tools.html#comparison"  class="cat-cell-item"><span class="cat-cell-icon">📊</span> Comparison</a>
+                <a href="ai-tools.html#future"      class="cat-cell-item"><span class="cat-cell-icon">🔭</span> Future Tools</a>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="cat-row-head">📚 Guides</td>
+            <td class="cat-cells">
+              <div class="cat-cells-inner">
+                <a href="guides.html"               class="cat-cell-item"><span class="cat-cell-icon">🟢</span> Beginner</a>
+                <a href="guides.html"               class="cat-cell-item"><span class="cat-cell-icon">🔴</span> Advanced</a>
+                <a href="guides.html"               class="cat-cell-item"><span class="cat-cell-icon">🔵</span> Studio Guides</a>
+                <a href="guides.html"               class="cat-cell-item"><span class="cat-cell-icon">🟡</span> Scripting</a>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- About section -->
+    <div class="content-card">
+      <p>
+        <strong>RobloxTechWiki</strong> is a free, community-driven knowledge base dedicated to
+        <a href="studio.html" class="wiki-link">Roblox Studio</a>, Lua scripting, and the growing
+        ecosystem of <a href="ai-tools.html" class="wiki-link">AI tools</a> built for Roblox developers.
+        Whether you're a total beginner or a seasoned game developer, you'll find clear guides,
+        tutorials, and reference articles here.
+        <a href="about.html" style="float:right;color:var(--link);font-family:var(--font-ui);font-size:13.5px">Learn more »</a>
+      </p>
+    </div>
+
+    <!-- Featured Articles -->
+    <div class="content-card">
+      <h2 class="sec-head">⭐ Featured Articles</h2>
+      <div class="feat-grid">
+        <a href="studio.html" class="feat-card">
+          <div class="fc-img">🎮</div>
+          <div class="fc-body">
+            <div class="fc-cat">Studio</div>
+            <div class="fc-title">Roblox Studio: Complete Overview</div>
+            <div class="fc-desc">Everything you need to know about Roblox's official game-development environment — from setup to advanced workflows.</div>
+            <div class="fc-meta">📅 Apr 28, 2025 · 8 min read</div>
+          </div>
+        </a>
+        <a href="ai-tools.html" class="feat-card">
+          <div class="fc-img">🤖</div>
+          <div class="fc-body">
+            <div class="fc-cat">AI Tools</div>
+            <div class="fc-title">AI & Tech Tools for Roblox</div>
+            <div class="fc-desc">Discover Lemonade AI, Pishi.ai, and the next generation of AI-powered tools reshaping Roblox development.</div>
+            <div class="fc-meta">📅 Apr 30, 2025 · 6 min read</div>
+          </div>
+        </a>
+        <a href="article.html" class="feat-card">
+          <div class="fc-img">📝</div>
+          <div class="fc-body">
+            <div class="fc-cat">Scripting</div>
+            <div class="fc-title">Scripting Basics in Roblox Studio</div>
+            <div class="fc-desc">A hands-on introduction to Lua scripting in Roblox Studio — variables, functions, events, and your first interactive game.</div>
+            <div class="fc-meta">📅 Apr 20, 2025 · 10 min read</div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Quick links -->
+      <h2 class="sec-head" style="margin-top:1.5rem">🔗 Quick Links</h2>
+      <div class="quick-grid">
+        <a href="guides.html"   class="quick-card"><span class="qc-icon">📚</span><span class="qc-label">Roblox Guides</span></a>
+        <a href="studio.html"   class="quick-card"><span class="qc-icon">🎮</span><span class="qc-label">Studio</span></a>
+        <a href="ai-tools.html" class="quick-card"><span class="qc-icon">🤖</span><span class="qc-label">AI Tools</span></a>
+        <a href="article.html"  class="quick-card"><span class="qc-icon">📝</span><span class="qc-label">Scripting</span></a>
+        <a href="search.html"   class="quick-card"><span class="qc-icon">🔎</span><span class="qc-label">Search</span></a>
+        <a href="about.html"    class="quick-card"><span class="qc-icon">ℹ️</span><span class="qc-label">About</span></a>
+      </div>
+
+      <!-- Recent updates -->
+      <h2 class="sec-head" style="margin-top:1.5rem">🕐 Recent Updates</h2>
+      <ul class="recent-list">
+        <li class="recent-item">
+          <div class="recent-dot"></div>
+          <div>
+            <a href="ai-tools.html" class="recent-title">AI &amp; Tech Tools for Roblox — Updated</a>
+            <div class="recent-meta">Added Lemonade AI comparison table · Apr 30, 2025</div>
+          </div>
+        </li>
+        <li class="recent-item">
+          <div class="recent-dot"></div>
+          <div>
+            <a href="studio.html" class="recent-title">Roblox Studio Overview — New sections added</a>
+            <div class="recent-meta">AI Tools in Studio section · Apr 28, 2025</div>
+          </div>
+        </li>
+        <li class="recent-item">
+          <div class="recent-dot"></div>
+          <div>
+            <a href="guides.html" class="recent-title">Roblox Guides Hub — 4 new guides</a>
+            <div class="recent-meta">Advanced Lua, Pathfinding, UI Design · Apr 25, 2025</div>
+          </div>
+        </li>
+        <li class="recent-item">
+          <div class="recent-dot"></div>
+          <div>
+            <a href="article.html" class="recent-title">Scripting Basics — RemoteEvents section</a>
+            <div class="recent-meta">Client-server communication guide · Apr 20, 2025</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="ft-title">RobloxTechWiki</div>
+        <ul class="ft-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#contribute">How to Contribute</a></li>
+          <li><a href="about.html#mission">Our Mission</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Navigate</div>
+        <ul class="ft-links">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="studio.html">Roblox Studio</a></li>
+          <li><a href="ai-tools.html">AI Tools</a></li>
+          <li><a href="article.html">Scripting</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Legal</div>
+        <ul class="ft-links">
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Recent Changes</div>
+        <ul class="ft-links">
+          <li><a href="ai-tools.html">Updated: AI Tools</a></li>
+          <li><a href="studio.html">Updated: Studio Guide</a></li>
+          <li><a href="guides.html">New: 4 Guides Added</a></li>
+          <li><a href="#">View All Changes</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== AUTH PAGE ===== -->
+<div class="auth-page">
+  <div class="auth-card">
+
+    <div class="auth-card-header">
+      <div class="auth-icon">✨</div>
+      <div class="auth-title">Join the Wiki</div>
+      <div class="auth-sub">Create a free RobloxTechWiki account</div>
+    </div>
+
+    <div class="auth-body">
+      <div class="demo-notice">
+        ⚠️ <strong>Demo mode:</strong> Accounts are stored locally in your browser. No email verification required — just pick a username and password.
+      </div>
+
+      <div class="alert alert-error"   id="reg-error"></div>
+      <div class="alert alert-success" id="reg-success">
+        ✅ Account created! Redirecting you…
+      </div>
+
+      <form id="register-form" autocomplete="off" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="r-username">Username</label>
+          <input class="form-input" type="text" id="r-username" placeholder="Choose a username (min. 3 chars)" required autocomplete="username" />
+          <div class="form-hint">Letters, numbers, and underscores only.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="r-email">Email</label>
+          <input class="form-input" type="email" id="r-email" placeholder="your@email.com" required autocomplete="email" />
+          <div class="form-hint">Used only to identify your account locally.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="r-password">Password</label>
+          <input class="form-input" type="password" id="r-password" placeholder="Choose a password (min. 6 chars)" required autocomplete="new-password" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="r-confirm">Confirm Password</label>
+          <input class="form-input" type="password" id="r-confirm" placeholder="Repeat your password" required autocomplete="new-password" />
+        </div>
+
+        <button type="submit" class="btn-primary">
+          ✨ Create Account
+        </button>
+      </form>
+    </div>
+
+    <div class="auth-footer">
+      Already have an account? <a href="login.html">Log in →</a>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

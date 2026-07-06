@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roblox Studio — RobloxTechWiki</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="dark.css" />
+  <script>
+    (function(){ document.documentElement.setAttribute('data-theme', localStorage.getItem('rtw-theme') || 'dark'); })();
+  </script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="site-nav">
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon">RTW</div>
+    <div>
+      <span class="nav-logo-name">RobloxTechWiki</span>
+      <span class="nav-logo-sub">Knowledge Base</span>
+    </div>
+  </a>
+  <div class="nav-search">
+    <input type="text" id="nav-search-input" placeholder="Search RobloxTechWiki…" autocomplete="off" />
+    <button class="nav-search-btn" id="nav-search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="nav-links">
+    <a href="guides.html"   class="nav-link">Guides</a>
+    <a href="studio.html"   class="nav-link active">Studio</a>
+    <a href="ai-tools.html" class="nav-link">AI Tools</a>
+    <a href="about.html"    class="nav-link">About</a>
+  </div>
+  <div class="nav-actions">
+    <button class="dark-mode-btn" id="dark-mode-btn">🌙 Dark mode</button>
+    <a href="login.html" class="nav-login">👤 Log in</a>
+  </div>
+</nav>
+
+<!-- ===== PAGE BODY ===== -->
+<div class="page-body">
+
+  <!-- Left Sidebar -->
+  <aside class="wiki-sidebar" id="wiki-sidebar">
+    <div class="sb-panel">
+      <div class="sb-panel-title">Contents <button class="toc-toggle-btn" id="toc-toggle">[hide]</button></div>
+      <div class="sb-panel-body">
+        <ul class="sb-toc-list" id="toc-list">
+          <li><a href="#what-is-studio"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">1</span>What is Roblox Studio?</a></li>
+          <li><a href="#download"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">2</span>How to Download</a></li>
+          <li><a href="#interface"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">3</span>Interface Overview</a></li>
+          <li><a href="#tools"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">4</span>Basic Tools</a></li>
+          <li><a href="#terrain"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">5</span>Terrain Editor</a></li>
+          <li><a href="#ai-tools"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">6</span>AI Tools in Studio</a></li>
+          <li><a href="#tips"><span style="color:var(--text2);font-size:10.5px;margin-right:4px">7</span>Tips &amp; Shortcuts</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">Navigation</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="index.html">🏠 Main Page</a></li>
+          <li><a href="guides.html">📚 Roblox Guides</a></li>
+          <li><a href="studio.html" class="active">🎮 Roblox Studio</a></li>
+          <li><a href="ai-tools.html">🤖 AI &amp; Tech Tools</a></li>
+          <li><a href="article.html">📄 Scripting Basics</a></li>
+          <li><a href="about.html">ℹ️ About</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sb-panel">
+      <div class="sb-panel-title">See Also</div>
+      <div class="sb-panel-body">
+        <ul class="sb-nav">
+          <li><a href="article.html">Scripting Basics</a></li>
+          <li><a href="ai-tools.html">AI Tools</a></li>
+          <li><a href="guides.html">Studio Guides</a></li>
+          <li><a href="#">Animation Editor</a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="page-content-wrap">
+    <div class="content-card">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="bc-sep">›</span>
+        <span>Roblox Studio</span>
+      </nav>
+
+      <!-- Page tabs -->
+      <div class="page-tabs">
+        <div class="page-tabs-left">
+          <a href="#" class="ptab active">🎮 Article</a>
+          <a href="#" class="ptab">💬 Discussion</a>
+        </div>
+        <div class="page-tabs-right">
+          <a href="#" class="ptab">✏️ Edit</a>
+          <a href="#" class="ptab">🕐 History</a>
+          <a href="#" class="ptab">🔄 Refresh</a>
+        </div>
+      </div>
+
+      <!-- Infobox -->
+      <div class="infobox">
+        <div class="infobox-head">Roblox Studio</div>
+        <div class="infobox-img">🎮</div>
+        <table>
+          <tr><th>Developer</th><td>Roblox Corporation</td></tr>
+          <tr><th>Platform</th><td>Windows, macOS</td></tr>
+          <tr><th>Language</th><td>Lua (Luau)</td></tr>
+          <tr><th>Price</th><td>Free</td></tr>
+          <tr><th>Latest</th><td>v0.631 (2025)</td></tr>
+          <tr><th>Category</th><td><a href="guides.html">Studio</a></td></tr>
+        </table>
+        <div class="infobox-caption">Roblox Studio is free to download and use.</div>
+      </div>
+
+      <h1 class="article-title">Roblox Studio</h1>
+      <p class="article-sub">The official, free game-development environment for creating Roblox experiences.</p>
+      <div class="article-meta">
+        <span>📁 Category: <a href="guides.html">Studio</a></span>
+        <span>🕐 Last edited: <strong>April 28, 2025</strong></span>
+        <span>👁️ 5,102 views</span>
+      </div>
+
+      <div class="content-body clearfix">
+
+        <p>
+          <strong>Roblox Studio</strong> is the official, free integrated development environment
+          (IDE) provided by Roblox Corporation for building games and experiences on the
+          <a href="https://www.roblox.com" class="wiki-link">Roblox platform</a>. It includes a
+          3D viewport, a script editor, a terrain editor, an animation editor, and a full
+          suite of publishing tools — all in one application.
+        </p>
+
+        <div class="notice">
+          <strong>ℹ️ Note</strong>
+          Roblox Studio is available for <strong>Windows</strong> and <strong>macOS</strong> only.
+          A browser-based preview is available, but full development requires the desktop app.
+        </div>
+
+        <h2 id="what-is-studio">What is Roblox Studio?</h2>
+        <p>
+          Roblox Studio is more than just a game engine — it is a complete creative platform.
+          Developers use it to:
+        </p>
+        <ul>
+          <li>Design and build 3D worlds with parts, models, and terrain</li>
+          <li>Write game logic in <a href="article.html" class="wiki-link">Lua (Luau)</a></li>
+          <li>Animate characters and objects</li>
+          <li>Create graphical user interfaces (GUIs)</li>
+          <li>Publish and monetize experiences directly to the Roblox platform</li>
+        </ul>
+        <p>
+          Over 7 million developers use Studio to create more than 40 million experiences visited
+          by 80+ million daily active Roblox players.
+        </p>
+
+        <h2 id="download">How to Download</h2>
+        <p>Installing Roblox Studio is fast and free:</p>
+        <ol>
+          <li>Visit <strong>create.roblox.com</strong> and sign in (or create a free account).</li>
+          <li>Click <strong>Start Creating</strong>.</li>
+          <li>The Studio installer will download automatically.</li>
+          <li>Run the installer — it only takes a minute.</li>
+          <li>Studio opens and logs you in automatically.</li>
+        </ol>
+        <p>Studio updates itself automatically every time you launch it.</p>
+
+        <h2 id="interface">Interface Overview</h2>
+        <p>Studio's interface has several key panels:</p>
+        <table class="wiki-table">
+          <thead>
+            <tr><th>Panel</th><th>Purpose</th><th>Shortcut</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Explorer</strong></td><td>Hierarchical view of all objects in the game</td><td>Alt + X</td></tr>
+            <tr><td><strong>Properties</strong></td><td>Edit properties of the selected object</td><td>Alt + P</td></tr>
+            <tr><td><strong>Toolbox</strong></td><td>Browse and insert community-made models &amp; plugins</td><td>Alt + T</td></tr>
+            <tr><td><strong>Script Editor</strong></td><td>Write and debug Lua scripts</td><td>Double-click a Script</td></tr>
+            <tr><td><strong>Output</strong></td><td>View print messages, warnings, and errors</td><td>Alt + O</td></tr>
+            <tr><td><strong>Viewport</strong></td><td>3D preview of your game world</td><td>(always visible)</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="tools">Basic Tools</h2>
+        <p>The Studio toolbar gives you essential building tools:</p>
+        <ul>
+          <li><strong>Select (V)</strong> — select and inspect objects</li>
+          <li><strong>Move (G)</strong> — drag objects in 3D space</li>
+          <li><strong>Scale (H)</strong> — resize objects</li>
+          <li><strong>Rotate (R)</strong> — rotate objects around any axis</li>
+          <li><strong>Part button</strong> — insert a new block, sphere, cylinder, or wedge</li>
+          <li><strong>Anchor</strong> — pin a part in place so physics cannot move it</li>
+        </ul>
+
+        <div class="notice tip">
+          <strong>✅ Pro Tip</strong>
+          Hold <code>Ctrl</code> while clicking to multi-select objects. Use <code>Ctrl+G</code>
+          to group them into a Model — great for organising complex builds.
+        </div>
+
+        <h2 id="terrain">Terrain Editor</h2>
+        <p>
+          The built-in <strong>Terrain Editor</strong> lets you sculpt realistic landscapes without
+          any external tools. You can generate terrain automatically or paint it by hand.
+        </p>
+        <p>Key terrain tools include:</p>
+        <ul>
+          <li><strong>Generate</strong> — create entire worlds procedurally (set biomes, hills, water level)</li>
+          <li><strong>Add / Subtract</strong> — brush-based sculpting to raise or lower terrain</li>
+          <li><strong>Paint</strong> — apply material textures (grass, rock, sand, snow, water)</li>
+          <li><strong>Smooth</strong> — blend terrain transitions for a natural look</li>
+          <li><strong>Fill</strong> — fill a region with a specific material</li>
+        </ul>
+
+        <h2 id="ai-tools">AI Tools in Studio</h2>
+        <p>
+          Roblox has been integrating AI assistance directly into Studio. The
+          <strong>AI Assistant</strong> (powered by Roblox's own models) can help with:
+        </p>
+        <ul>
+          <li>Generating scripts from plain-English descriptions</li>
+          <li>Explaining what an existing script does</li>
+          <li>Autocompleting code snippets</li>
+          <li>Suggesting fixes for common errors</li>
+        </ul>
+        <p>
+          Third-party tools like <a href="ai-tools.html" class="wiki-link">Lemonade AI</a> extend
+          this further, offering model generation, level design assistance, and advanced
+          scripting templates from natural-language prompts.
+        </p>
+
+        <div class="notice">
+          <strong>🤖 See Also</strong>
+          Check out the <a href="ai-tools.html" class="wiki-link">AI &amp; Tech Tools</a> article
+          for a full comparison of AI tools available for Roblox developers.
+        </div>
+
+        <h2 id="tips">Tips &amp; Shortcuts</h2>
+        <table class="wiki-table">
+          <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td><code>Ctrl + Z / Y</code></td><td>Undo / Redo</td></tr>
+            <tr><td><code>Ctrl + D</code></td><td>Duplicate selected objects</td></tr>
+            <tr><td><code>Ctrl + G</code></td><td>Group into Model</td></tr>
+            <tr><td><code>Ctrl + U</code></td><td>Ungroup</td></tr>
+            <tr><td><code>F5</code></td><td>Playtest (server mode)</td></tr>
+            <tr><td><code>F8</code></td><td>Stop playtesting</td></tr>
+            <tr><td><code>Alt + A</code></td><td>Select all children</td></tr>
+            <tr><td><code>Ctrl + Shift + F</code></td><td>Quick search in Explorer</td></tr>
+          </tbody>
+        </table>
+
+      </div><!-- /content-body -->
+
+      <div class="article-cats">
+        <span class="cats-label">Categories:</span>
+        <a href="guides.html" class="cat-tag">Studio</a>
+        <a href="guides.html" class="cat-tag">Beginner</a>
+        <a href="guides.html" class="cat-tag">Development Tools</a>
+        <a href="ai-tools.html" class="cat-tag">AI Tools</a>
+      </div>
+
+      <div class="article-foot">
+        <span class="article-ts">📅 Last edited <strong>April 28, 2025</strong> by RobloxTechWiki editors</span>
+        <a href="#" class="btn-edit">✏️ Edit / Contribute</a>
+      </div>
+
+    </div><!-- /content-card -->
+  </div><!-- /page-content-wrap -->
+</div><!-- /page-body -->
+
+<div id="sb-overlay" class="sb-overlay"></div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="ft-title">RobloxTechWiki</div>
+        <ul class="ft-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#contribute">How to Contribute</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Navigate</div>
+        <ul class="ft-links">
+          <li><a href="index.html">Main Page</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="ai-tools.html">AI Tools</a></li>
+          <li><a href="article.html">Scripting</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Legal</div>
+        <ul class="ft-links">
+          <li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-title">Recent Changes</div>
+        <ul class="ft-links">
+          <li><a href="#">AI Tools section added</a></li>
+          <li><a href="#">Shortcuts table added</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="ft-logo">RobloxTechWiki</span>
+      <span class="ft-copy">Content available under CC BY-SA 4.0. Not affiliated with Roblox Corporation.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
